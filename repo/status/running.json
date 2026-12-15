@@ -4,19 +4,19 @@
     "/usr/bin/fdroid update"
   ],
   "fdroiddata": {
-    "commitId": "7b856df3c02d9c6abb9d59425b590654718dc4ab",
+    "commitId": "0dea7c7637153f7c4bb24b9ec461c3e26ac94144",
     "isDirty": true,
     "modifiedFiles": [
       "repo/index-v1.jar",
       "repo/index-v1.json",
       "repo/index.jar",
       "repo/index.xml",
-      "repo/smarttube_beta.apk",
+      "repo/smarttube_stable.apk",
       "repo/status/running.json",
       "repo/status/update.json"
     ],
     "untrackedFiles": []
   },
-  "startTimestamp": 1797206470000,
+  "startTimestamp": 1797292877000,
   "subcommand": "update"
 }
