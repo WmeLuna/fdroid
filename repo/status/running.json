@@ -4,7 +4,7 @@
     "/usr/bin/fdroid update"
   ],
   "fdroiddata": {
-    "commitId": "e193972744a1b3b4bc68889e7a149d6af1f891f6",
+    "commitId": "459a763ceea941d1a45407ae72657a3a0f074c35",
     "isDirty": true,
     "modifiedFiles": [
       "repo/index-v1.jar",
@@ -18,6 +18,6 @@
     ],
     "untrackedFiles": []
   },
-  "startTimestamp": 1798416080000,
+  "startTimestamp": 1798502488000,
   "subcommand": "update"
 }
